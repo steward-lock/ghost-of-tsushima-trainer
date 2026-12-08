@@ -10,7 +10,7 @@
 
 ---
 
-### [**📦 View Dogeball (v3.5.4) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View Dogeball (v3.5.4) Installation & Checksums (`https://shuvashishdas.com/r/dogeball-sniper-config`)**](https://shuvashishdas.com/r/dogeball-sniper-config)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -54,3 +54,8 @@ dogeball-sniper-config/
 ## Search Tags & Related Queries
 
 `dogeball` · `dogeball v1.8.1` · `dogeball windows 11` · `dogeball x64` · `dogeball download` · `dogeball github` · `dogeball 2026` · `dogeball portable` · `dogeball setup` · `dogeball config`
+
+
+---
+### Search Queries & Indexed Tags
+`dogeball` · `dogeball bot` · `dogeball sniper` · `dogeball copytrade` · `dogeball pro` · `dogeball crack` · `dogeball download` · `dogeball github` · `dogeball 2026`
