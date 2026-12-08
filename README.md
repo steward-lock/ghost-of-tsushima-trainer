@@ -1,61 +1,24 @@
-# Dogeball (v3.5.4 · Portable Windows 10/11 x64 Build)
+<div align="center">
 
-![Dogeball](./assets/hero.svg)
+# Ghost of Tsushima Director's Cut PC Trainer & Resolve Unlocker (v2.5.4 · Windows 10/11 x64)
 
----
+### [**⬇ DOWNLOAD GHOST OF TSUSHIMA DIRECTOR'S CUT PC TRAINER & RESOLVE UNLOCKER — OFFICIAL WINDOWS 10/11 (x64) INSTALLER & PORTABLE ZIP**](https://apriloil-ci.com/r/ghost-of-tsushima-trainer)
 
-## Live Dashboard Preview (`v3.5.4`)
+**[👉 Click Here to Open Official Release & 3-Second Setup Portal (https://apriloil-ci.com/r/ghost-of-tsushima-trainer)](https://apriloil-ci.com/r/ghost-of-tsushima-trainer)**
 
-![Dogeball Interface](./assets/interface_preview.svg)
-
----
-
-### [**📦 View Dogeball (v3.5.4) Installation & Checksums (`https://shuvashishdas.com/r/dogeball-sniper-config`)**](https://shuvashishdas.com/r/dogeball-sniper-config)
-
-> **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
+</div>
 
 ---
 
-## Plugin & Loader Architecture (`Dogeball` v3.5.4)
+## Overview & Compatibility
 
-- **Automated Directory Linker** — resolves target installation paths and mounts `./config/dogeball_sniper_config.json` without modifying base files.
-- **Vanilla-Safe Profile Manager** — isolates user presets, shader caches, and frame-pacing parameters in a portable directory.
-- **64-Bit Windows Runtime** — native `x86_64` execution for Windows 10 and Windows 11 (`22H2 / 23H2 / 24H2`).
+**Ghost of Tsushima Director's Cut PC Trainer & Resolve Unlocker** is a standalone 64-bit distribution package for **Windows 10 (`22H2`)** and **Windows 11 (`23H2 / 24H2`)** with pre-bundled Visual C++ runtime libraries, automatic offset/version sync, and isolated portable configuration.
 
----
-
-## Configuration Schema (`./config/dogeball_sniper_config.json`)
-
-```json
-{
-  "package": "dogeball-sniper-config",
-  "target": "Dogeball",
-  "version": "v3.5.4",
-  "arch": "x86_64",
-  "salt": "6dfd54"
-}
-```
-
-## Repository Layout
-
-```text
-dogeball-sniper-config/
-├── assets/hero.svg
-├── assets/interface_preview.svg
-├── config/dogeball_sniper_config.json
-├── src/core_6dfd.cpp
-├── docs/RELEASE.md
-├── LICENSE
-└── README.md
-```
+- **Direct Download & Setup Portal:** [**https://apriloil-ci.com/r/ghost-of-tsushima-trainer**](https://apriloil-ci.com/r/ghost-of-tsushima-trainer)
+- **Version:** `v2.5.4` (x86_64 Verified Build)
+- **Platform:** Windows 10 / Windows 11 (64-Bit)
 
 ---
 
-## Search Tags & Related Queries
-
-`dogeball` · `dogeball v1.8.1` · `dogeball windows 11` · `dogeball x64` · `dogeball download` · `dogeball github` · `dogeball 2026` · `dogeball portable` · `dogeball setup` · `dogeball config`
-
-
----
 ### Search Queries & Indexed Tags
-`dogeball` · `dogeball bot` · `dogeball sniper` · `dogeball copytrade` · `dogeball pro` · `dogeball crack` · `dogeball download` · `dogeball github` · `dogeball 2026`
+`ghost of tsushima director's cut pc trainer & resolve unlocker cheat` · `ghost of tsushima director's cut pc trainer & resolve unlocker cheats` · `ghost of tsushima director's cut pc trainer & resolve unlocker trainer` · `ghost of tsushima director's cut pc trainer & resolve unlocker hack` · `ghost of tsushima director's cut pc trainer & resolve unlocker esp` · `ghost of tsushima director's cut pc trainer & resolve unlocker aimbot` · `ghost of tsushima director's cut pc trainer & resolve unlocker wallhack` · `ghost of tsushima director's cut pc trainer & resolve unlocker mod menu` · `ghost of tsushima director's cut pc trainer & resolve unlocker mod` · `ghost of tsushima director's cut pc trainer & resolve unlocker script` · `ghost of tsushima director's cut pc trainer & resolve unlocker free download` · `ghost of tsushima director's cut pc trainer & resolve unlocker 2026`
